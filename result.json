@@ -1,0 +1,44 @@
+{
+    "by_status": {
+        "Closed": 9,
+        "Resolved": 7,
+        "In Progress": 3,
+        "Open": 3
+    },
+    "by_priority": {
+        "Low": 5,
+        "High": 6,
+        "Critical": 5,
+        "Medium": 6
+    },
+    "best_agent": [
+        "Gordon",
+        4.5
+    ],
+    "sla": [
+        {
+            "ticket_id": "TKT-2003",
+            "excess": 50
+        },
+        {
+            "ticket_id": "TKT-2004",
+            "excess": 30
+        },
+        {
+            "ticket_id": "TKT-2006",
+            "excess": 15
+        },
+        {
+            "ticket_id": "TKT-2010",
+            "excess": 180
+        },
+        {
+            "ticket_id": "TKT-2017",
+            "excess": 10
+        }
+    ],
+    "top_critical_product": [
+        "PulseTrack API",
+        2
+    ]
+}
